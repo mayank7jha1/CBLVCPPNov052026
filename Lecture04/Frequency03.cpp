@@ -16,6 +16,7 @@ int main() {
   // element will find out how many times it has occurred inside the current
   // array.
 
+  // Computations : ~n^n :
   for (int i = 0; i < n; i++) {
     int key = a[i];
     int count = 0;

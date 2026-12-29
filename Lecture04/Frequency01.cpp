@@ -14,6 +14,7 @@ int main() {
   int key;
   cin >> key;
 
+  // Computations : ~n
   int count = 0;
   for (int i = 0; i < n; i++) {
     if (a[i] == key) {
