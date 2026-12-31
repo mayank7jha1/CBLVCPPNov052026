@@ -16,7 +16,7 @@ int main() {
     cin >> a[i];
   }
 
-  // Computations : n*q : (2*10^5)^2 : 4*10^10 :
+  // Computations : n*q : (2*10^5)^2 :
   // 1 sec : 10^8 computations :
   // Optimise : 
   for (int i = 1; i <= q; i++) {
